@@ -1,0 +1,25 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo '=== NOW (live at boot) ==='; echo \"Local: $(date)\"; echo \"UTC:   $(date -u)\"; echo \"Day:   $(date +%A)\"; echo; cat 'Meta/continuity/session-preamble.md'; echo; echo '=== continuous-thread (where I left off) ==='; cat 'Meta/continuity/continuous-thread.md'"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/session-end.sh"
+          }
+        ]
+      }
+    ]
+  }
+}
