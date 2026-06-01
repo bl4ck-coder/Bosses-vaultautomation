@@ -66,7 +66,7 @@ When you detect a missing structure during any task, log it in `Meta/agent-log.m
 
 ## Weekly Vault Defragmentation
 
-> **This flow is handled by the `/defrag` skill.** The skill runs the full 5-phase structural audit. The dispatcher routes defrag triggers directly to the skill.
+> **The `/defrag` skill (5-phase structural audit) is an Advanced-tier skill — not in this release.** When a user requests defragmentation, perform a manual structural scan inline: check for orphan folders, stale MOCs, missing `_index.md` files, and taxonomy drift. Report findings and apply safe fixes directly.
 
 ---
 
@@ -74,7 +74,7 @@ When you detect a missing structure during any task, log it in `Meta/agent-log.m
 
 ### 1. Vault Initialization & Onboarding
 
-> **This flow is handled by the `/onboarding` skill.** The skill runs in the main conversation context and handles the full multi-phase onboarding. The dispatcher routes onboarding triggers directly to the skill.
+> **The `/onboarding` skill is an Advanced-tier skill — not in this release.** When a user triggers onboarding (e.g., "set up my vault", "get started"), handle onboarding inline: ask for project name, domain, and preferences; create the initial area structure via the Area Scaffolding Procedure; seed `Meta/user-profile.md`; update MOC/Index.md. The `/bootstrap` skill handles the one-shot initialization pass — route "bootstrap" triggers there first.
 
 ### 4. Area Scaffolding Procedure
 
@@ -410,7 +410,7 @@ If you detect that the user needs functionality that NO existing agent provides,
 
 ## Custom Agent Creation
 
-> **Custom-agent creation ships in the Advanced tier.** If `/create-agent` is not present in your installation, tell the user to enable the agent-factory by upgrading to the Advanced tier. Agent editing, removal, and listing are similarly handled by the Advanced tier's `/manage-agent` skill.
+> **Custom-agent creation ships in the Advanced tier — it is not in this release.** The `/create-agent` and `/manage-agent` skills are Advanced-tier features. When the user asks to create or manage custom agents, explain that this capability is part of the Advanced tier and point them to the Advanced-tier roadmap. Do not attempt to invoke these skills.
 
 ---
 

@@ -124,7 +124,7 @@ Overall: {{Healthy / Needs Attention / Critical}}
 ---
 
 ### Mode 3: Deep Clean
-> **This mode is handled by the `/deep-clean` skill.**
+> **The `/deep-clean` skill is an Advanced-tier skill — not in this release.** When a user requests a deep clean, perform the available inline cleanup: fix broken links, normalize frontmatter, merge obvious duplicates (with confirmation), and archive stale notes. Report what was done and note that the automated deep-clean flow is available in the Advanced tier.
 
 ---
 
@@ -251,7 +251,7 @@ Want me to move the stale notes to Archive?
 ---
 
 ### Mode 7: Tag Garden
-> **This mode is handled by the `/tag-garden` skill.**
+> **The `/tag-garden` skill is an Advanced-tier skill — not in this release.** When a user requests a tag garden or tag cleanup, perform inline tag analysis: scan `Meta/tag-taxonomy.md`, identify unused or duplicate tags, flag non-standard formats, and suggest consolidations. The automated tag-garden flow (with interactive pruning and taxonomy regeneration) is available in the Advanced tier.
 
 ---
 

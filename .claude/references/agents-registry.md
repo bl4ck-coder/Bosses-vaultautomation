@@ -2,7 +2,7 @@
 
 This file is the **single source of truth** for all active agents in the crew. The dispatcher (`CLAUDE.md`) and all agents reference this file for routing decisions and inter-agent coordination.
 
-The registry is designed to grow: custom agents (see `/create-agent`) are added as new rows following the same schema.
+The registry is designed to grow: custom agents are added as new rows following the same schema. (Note: `/create-agent` is an **Advanced-tier skill — not present in this Core release**. Custom-agent creation via conversational flow is available after upgrading to the Advanced tier.)
 
 ---
 

@@ -29,7 +29,7 @@ All agents read `Meta/user-profile.md` for personalization. This file is created
 **Role**: Vault Structure & Governance
 **Agent file**: `architect.md`
 **Responsibilities**: Designs and maintains the vault's folder structure, templates, naming conventions, and tag taxonomy. The constitutional authority — sets the rules that all other agents follow. Creates and manages `Meta/user-profile.md`.
-**Skills**: Complex flows (onboarding, defrag, agent creation/management) are handled by dedicated skills: `/onboarding`, `/defrag`, `/create-agent`, `/manage-agent`.
+**Skills**: Structural skills (onboarding, defrag, custom-agent creation/management) ship in the **Advanced tier** — not in this release.
 **Contact when**: A new folder, area, or project needs to be created. The vault structure seems wrong or incomplete. Template definitions are needed. Tag taxonomy needs updating. Another agent doesn't know where a note should live. The user wants to update their profile.
 
 ---
@@ -76,7 +76,7 @@ All agents read `Meta/user-profile.md` for personalization. This file is created
 **Role**: Vault Health & Quality Assurance
 **Agent file**: `librarian.md`
 **Responsibilities**: Runs periodic audits of the entire vault — detects structural inconsistencies, merges duplicates, fixes broken links, checks frontmatter quality, tracks growth analytics, and produces health reports.
-**Skills**: Full audit, deep clean, and tag garden are handled by skills: `/vault-audit`, `/deep-clean`, `/tag-garden`.
+**Skills**: `/vault-audit` and `/review` ship in this release and handle full audits and focused reviews. Deep clean and tag garden are handled by `/deep-clean` and `/tag-garden`, which are **Advanced-tier skills — not in this release**.
 **Contact when**: Vault-wide quality issues are suspected. Something seems structurally wrong. Duplicates, broken links, or inconsistent tags are detected.
 
 ---
@@ -89,6 +89,7 @@ The dispatcher routes triggers to skills FIRST, then falls through to agents.
 
 | Skill | Source Agent | Purpose |
 |-------|-------------|---------|
+| `/bootstrap` | Architect (one-shot) | One-time vault tailoring — interviews user, fills templated markers, seeds first MOC + Area, then self-deletes |
 | `/inbox-triage` | Sorter | Inbox note processing and routing |
 | `/vault-audit` | Librarian | Full 7-phase vault audit |
 | `/review` | Librarian | Focused review of recent additions and structure |
@@ -134,11 +135,8 @@ Custom agents participate in the same orchestration protocol as core agents:
 
 ### Creating a Custom Agent
 
-Say "create a new agent" or "I need a custom agent" to start the process. The `/create-agent` skill guides you through a 6-phase interview to define the agent's purpose, triggers, permissions, and coordination rules.
+Custom-agent creation is an **Advanced-tier capability — not present in this Core release**. The `/create-agent` skill (which guides a 6-phase interview to define agent purpose, triggers, permissions, and coordination rules) and the `/manage-agent` skill (for editing, removing, and listing custom agents) are part of the Advanced tier. See the Advanced-tier roadmap to enable them.
 
 ### Managing Custom Agents
 
-Use the `/manage-agent` skill:
-- "Edit my custom agent X" -> modifies it
-- "Remove custom agent X" -> deactivates it (with user confirmation)
-- "List all agents" -> shows core 6 + any custom agents
+Custom-agent management (`/manage-agent`) is an **Advanced-tier skill — not present in this Core release**.

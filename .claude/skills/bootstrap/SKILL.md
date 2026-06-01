@@ -11,7 +11,7 @@ description: One-shot vault tailoring. Run ONCE after cloning the template. Use 
 Ask, then confirm a summary before acting:
 1. Project name + one-line purpose.
 2. Domain / field.
-3. Want the **Advanced** tier? (researcher, synthesizer, critic, /output, /expand-vault, agent-factory, graphify) — yes/no. *(Advanced files ship in a later release; in Core, record the answer and note what to enable.)*
+3. Want the **Advanced** tier? (researcher, synthesizer, critic, /output, /expand-vault, agent-factory, graphify) — yes/no. *(These are Advanced-tier skills — not in this release; record the answer and note what to enable when the user upgrades.)*
 4. Want **Integrations**? (transcriber) — yes/no.
 
 ## 2 · Fill templated markers
