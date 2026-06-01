@@ -1,5 +1,8 @@
 ---
 type: moc
+tags: [moc]
+created:
+status: draft
 ---
 
 # <PROJECT_NAME> — Home

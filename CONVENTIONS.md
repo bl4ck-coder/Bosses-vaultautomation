@@ -20,7 +20,7 @@ status: draft | filed
 - Use `[[Note Title]]`, not markdown links. Link contextually, in the body, where relevant. Don't over-link.
 
 ## Tagging
-- Lowercase, hyphenated. Keep the set small; let `/tag-garden` (Advanced) prune.
+- Lowercase, hyphenated. Keep the set small; let `/tag-garden` (Advanced — not in this release) prune.
 
 ## Rung-tags (epistemic honesty)
 On load-bearing claims, mark confidence inline: `[verified]` (primary source / replicated), `[hypothesis]` (proposed, untested), `[speculation]` (idea-stage). Optional for non-research vaults.

@@ -74,7 +74,7 @@ When you detect a missing structure during any task, log it in `Meta/agent-log.m
 
 ### 1. Vault Initialization & Onboarding
 
-> **The `/onboarding` skill is an Advanced-tier skill — not in this release.** When a user triggers onboarding (e.g., "set up my vault", "get started"), handle onboarding inline: ask for project name, domain, and preferences; create the initial area structure via the Area Scaffolding Procedure; seed `Meta/user-profile.md`; update MOC/Index.md. The `/bootstrap` skill handles the one-shot initialization pass — route "bootstrap" triggers there first.
+> **The `/onboarding` skill is an Advanced-tier skill — not in this release.** When a user triggers onboarding (e.g., "set up my vault", "get started"), handle onboarding inline: ask for project name, domain, and preferences; create the initial area structure via the Area Scaffolding Procedure; seed `Meta/user-profile.md`; update MOC/HOME.md. The `/bootstrap` skill handles the one-shot initialization pass — route "bootstrap" triggers there first.
 
 ### 4. Area Scaffolding Procedure
 
@@ -139,13 +139,13 @@ tags: [moc, {{area-tag}}]
 {{Links to active projects in this area}}
 
 ## Related MOCs
-- [[MOC/Index|Master Index]]
+- [[MOC/HOME|Home]]
 {{Links to related area MOCs}}
 ```
 
 #### Step 4: Update the Master MOC
 
-Add a link to the new area MOC in `MOC/Index.md`.
+Add a link to the new area MOC in `MOC/HOME.md`.
 
 #### Step 5: Create area-specific templates (if applicable)
 

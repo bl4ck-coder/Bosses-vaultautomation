@@ -41,7 +41,7 @@ Notes that are only filed get searched. Notes that are filed, linked, and pointe
 
 A single do-everything prompt gets worse as the system grows. Context fills up with irrelevant capabilities, the routing decisions become ambiguous, and the agent starts hedging.
 
-The crew design cuts this problem at the root. Each agent has a bounded role, a specific input/output contract, and its own context. The dispatcher routes your message to the right agent before the agent even starts. The agents can chain — Sorter can call Connector after filing, Connector can call Librarian after linking — but each step is handled by a focused agent with the right capabilities loaded.
+The crew design cuts this problem at the root. Each agent has a bounded role, a specific input/output contract, and its own context. The dispatcher routes your message to the right agent before the agent even starts. The agents chain through the dispatcher — the Sorter can signal that the Connector should link a new batch, and the dispatcher routes accordingly (agents suggest; they don't call each other directly) — but each step is handled by a focused agent with the right capabilities loaded.
 
 The registry (`.claude/references/agents-registry.md`) is the routing table. It's also the contract: if you add a custom agent via the Architect, it gets a row in the registry, and the dispatcher starts routing to it immediately.
 

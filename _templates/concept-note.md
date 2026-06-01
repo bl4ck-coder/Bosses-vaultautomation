@@ -12,4 +12,4 @@ status: draft
 ## Details
 
 ## Related
-- [[ ]]
+- (none yet)

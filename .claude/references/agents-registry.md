@@ -67,6 +67,7 @@ Skills handle complex, multi-step workflows extracted from agents. They are chec
 | `/inbox-triage` | sorter | "triage the inbox", "clean up the inbox", "sort my notes", "empty inbox", "file my notes", "process the inbox" | Inbox note processing, classification, and routing | active |
 | `/vault-audit` | librarian | "weekly review", "check the vault", "vault audit", "full audit", "vault health" | Full 7-phase vault audit | active |
 | `/review` | librarian | "review the vault", "quick review", "review notes", "review my notes" | Focused review of recent additions and structure | active |
+| `/bootstrap` | architect | "bootstrap", "set up this vault", "initialize", "tailor to my project" | One-time vault tailoring, self-deletes after run | active |
 
 > Advanced/Integration agents & skills are added here by `/bootstrap` when enabled, and by `/create-agent` thereafter.
 
