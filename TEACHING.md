@@ -60,3 +60,21 @@ Skills (the `/` commands) are a tier above agents for complex multi-step workflo
 **Keep `CONVENTIONS.md` as the contract.** Frontmatter schema, naming rules, wikilink style, and epistemic tags all live there. Agents apply it automatically; if you want to change a convention, change it there first so every agent inherits the update.
 
 **Update the continuous-thread at the end of every session.** One paragraph. "We did X. Open thread: Y. Next move: Z." This is not overhead — it's what makes the next session worth having.
+
+---
+
+## 5. The growth loop
+
+Most knowledge systems are passive: they organize what you put in. This vault can also grow itself.
+
+The mechanism is the growth loop, driven by three components:
+
+- **Researcher** — reads `Meta/knowledge-map.md` (the vault's target domains and known gaps) and researches the highest-priority gap from authoritative external sources (papers, documentation, the web). Produces concept notes: 300–800 words, frontmatter, epistemic tags, sources cited.
+- **Connector** — wires every new note into the existing knowledge graph (wikilinks, MOC entries). The Researcher creates; the Connector compounds.
+- **`/expand-vault`** — runs that sequence as a loop: pick a gap → researcher creates a note → connector wires it → reflect on what landed and what's now visible → pick the next gap → repeat. Each pass leaves the vault more connected than before.
+
+`/research-continue` resumes a previous researcher session without losing the queue or context.
+
+The difference this produces: a notebook grows linearly — one note in, one note filed. A vault running the growth loop grows the *connections* between notes as fast as the notes themselves, which means the value of each new note compounds on top of all the notes before it. That is what turns a note-taking system into a knowledge base.
+
+The growth engine ships by default and can be removed at bootstrap if the project doesn't need it.

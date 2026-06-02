@@ -30,8 +30,11 @@ Frontmatter schema, naming, wikilink, and tagging rules live in `CONVENTIONS.md`
 - Reference/research → `03-Resources/`.
 
 ## Agent Crew (Core)
-- **Architect** — structure, MOCs, templates. **Scribe** — captures. **Sorter** — files the inbox. **Seeker** — searches + answers with citations. **Connector** — finds links. **Librarian** — health audits.
+- **Architect** — structure, MOCs, templates. **Scribe** — captures. **Sorter** — files the inbox. **Seeker** — searches + answers with citations. **Connector** — finds links. **Librarian** — health audits. **Researcher** — finds knowledge gaps + researches them into new notes.
 - The dispatcher routes your message to the right agent. Registry: `.claude/references/agents-registry.md`.
+
+## Grow the vault
+Run `/expand-vault` to research a knowledge gap → create concept notes → wire them into the graph → repeat (the compounding growth loop). `Meta/knowledge-map.md` tracks target domains and known gaps. Use `/research-continue` to resume a previous research session.
 
 ## Quality Standards
 - Concept notes: 300–800 words, synthesize — don't copy verbatim.

@@ -19,7 +19,7 @@ Most note-taking systems produce piles. This one produces a knowledge base that 
 
 ## What's inside
 
-### 6 Core Agents
+### 7 Core Agents
 
 | Agent | Role |
 |-------|------|
@@ -29,10 +29,11 @@ Most note-taking systems produce piles. This one produces a knowledge base that 
 | **Seeker** | Full-text search, answers with citations, surfaces knowledge gaps |
 | **Connector** | Finds hidden links between notes; adds wikilinks across the graph |
 | **Librarian** | Weekly health audits: broken links, orphans, duplicates, stale notes |
+| **Researcher** | Finds knowledge gaps vs `Meta/knowledge-map.md`, researches from external sources, creates concept notes |
 
 The dispatcher routes your message to the right agent automatically. Registry: `.claude/references/agents-registry.md`.
 
-### 4 Core Skills
+### 6 Core Skills
 
 | Skill | What it does |
 |-------|-------------|
@@ -40,14 +41,18 @@ The dispatcher routes your message to the right agent automatically. Registry: `
 | `/inbox-triage` | Batch-process everything in `00-Inbox/` |
 | `/vault-audit` | Full 7-phase health audit |
 | `/review` | Focused review of recent additions and structure |
+| `/expand-vault` | Growth loop: pick a gap → researcher creates notes → connector wires them → reflect → repeat |
+| `/research-continue` | Resume the researcher's queue from where the previous session left off |
+
+Run `/expand-vault` and the researcher fills knowledge gaps, the connector wires them in — the vault compounds, not just stores.
 
 ---
 
 ## Tiers
 
-**Core (this release):** the 6 agents + 4 skills above. Ready to use now.
+**Core (this release):** the 7 agents + 6 skills above. Ready to use now.
 
-**Advanced (coming in later releases):** researcher, synthesizer, critic, `/output`, `/expand-vault`, agent-factory, graphify (knowledge graph).
+**Advanced (coming in later releases):** synthesizer, critic, `/output`, agent-factory (`/create-agent`, `/manage-agent`), graphify (knowledge graph), `/defrag`, `/tag-garden`, `/deep-clean`.
 
 **Integrations (coming in later releases):** transcriber (meetings and recordings to structured notes).
 

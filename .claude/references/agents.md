@@ -22,7 +22,7 @@ All agents read `Meta/user-profile.md` for personalization. This file is created
 
 ---
 
-## The Six Core Agents
+## The Seven Core Agents
 
 ### 1. Architect
 
@@ -81,6 +81,16 @@ All agents read `Meta/user-profile.md` for personalization. This file is created
 
 ---
 
+### 7. Researcher
+
+**Role**: Knowledge Expansion
+**Agent file**: `researcher.md`
+**Responsibilities**: The vault's growth engine. Reads `Meta/knowledge-map.md` to identify gaps between current coverage and the target domain, researches them from authoritative external sources (web, academic APIs, GitHub), and synthesizes the findings into concept notes. MANDATORY: always hands off to Connector after creating notes so new knowledge is wired into the graph immediately.
+**Skills**: `/expand-vault` (runs the research→wire→reflect loop) and `/research-continue` (resumes the researcher's queue from a previous session) both ship in this release.
+**Contact when**: The vault needs new knowledge that does not exist yet. A domain is thin or has known gaps. The user asks to "research X", "fill the gaps", or "expand the vault".
+
+---
+
 ## Skills
 
 Skills handle complex, multi-step workflows that were extracted from agents for better performance. They run in the main conversation context (not as subprocesses), which allows multi-turn conversations.
@@ -93,8 +103,10 @@ The dispatcher routes triggers to skills FIRST, then falls through to agents.
 | `/inbox-triage` | Sorter | Inbox note processing and routing |
 | `/vault-audit` | Librarian | Full 7-phase vault audit |
 | `/review` | Librarian | Focused review of recent additions and structure |
+| `/expand-vault` | Researcher | Manual growth loop — pick a gap → researcher creates notes → connector wires them → reflect → repeat |
+| `/research-continue` | Researcher | Resume the researcher's queue from where the previous session left off |
 
-> Advanced/Integration skills (e.g., `/onboarding`, `/create-agent`, `/defrag`, email/calendar, transcription, research) are not included in the Core tier. They are added by `/bootstrap` when enabled.
+> Advanced/Integration skills (e.g., `/create-agent`, `/defrag`, `/tag-garden`, `/deep-clean`, `/output`, email/calendar, transcription) are not included in the Core tier. They are added by `/bootstrap` when enabled.
 
 ---
 
@@ -116,6 +128,9 @@ When an agent detects work for another agent, it includes a `### Suggested next 
 | "This note should link to others" | Connector |
 | "Found related but unlinked notes" | Connector |
 | "Need to find an existing note" | Seeker |
+| "Vault needs new knowledge that doesn't exist yet" | Researcher |
+| "A domain is thin or has known gaps" | Researcher |
+| "New notes need wikilink integration" | Connector (suggested by Researcher) |
 
 ---
 

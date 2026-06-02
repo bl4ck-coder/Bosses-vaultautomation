@@ -42,7 +42,7 @@ Type `/bootstrap` in the Claude Code prompt. The skill will:
 - Initialize the continuous-thread so the next session boots loaded.
 - Self-delete (it cannot and should not be re-run).
 
-After bootstrap, your vault is live.
+After bootstrap, your vault is live. Run `/expand-vault` at any time to grow the vault's knowledge; the Playwright MCP is optional but enhances the researcher's web access for JS-rendered sources.
 
 ---
 

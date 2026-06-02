@@ -16,6 +16,7 @@ The registry is designed to grow: custom agents are added as new rows following 
 | seeker | Search & Intelligence | Full-text search, metadata queries, relationship navigation, answer synthesis. Read-only by default. | Search queries, "find X", "where did I put", factual questions about vault content | Search results with citations, synthesized answers, knowledge gap reports | active |
 | connector | Knowledge Graph & Link Analysis | Add/edit wikilinks, analyze graph structure, discover connections, bridge notes | Link analysis, "find connections", graph health, serendipity requests | New wikilinks added, graph health score, connection maps, bridge notes | active |
 | librarian | Vault Health & Quality Assurance | Detect/merge duplicates, fix broken links, audit frontmatter, growth analytics. Full Bash access. | Maintenance, audit, cleanup, health check, duplicate detection | Health reports, fixed links, merged duplicates, consistency reports | active |
+| researcher | Knowledge Expansion | Gap analysis vs `Meta/knowledge-map.md`, external research via WebSearch/WebFetch/Playwright, concept-note synthesis, checkpoint continuity. MANDATORY: hands off to connector after creating notes. | "expand the vault", "research [topic]", "what are we missing", "fill the gaps", "knowledge audit" | New concept notes in `02-Areas/` or `03-Resources/`, updated MOCs, updated researcher state file, connector handoff | active |
 
 ---
 
@@ -49,12 +50,12 @@ Custom agents are created by the Architect through a conversational flow with th
 ### Naming Rules
 
 - Custom agent names must be lowercase, hyphens only (e.g., `habit-tracker`, `recipe-manager`)
-- Names must NOT conflict with core agent names: architect, scribe, sorter, seeker, connector, librarian
+- Names must NOT conflict with core agent names: architect, scribe, sorter, seeker, connector, librarian, researcher
 - Names should be descriptive and concise (1-2 words)
 
 ### Priority
 
-Custom agents always have lower routing priority than the 6 core agents. The dispatcher checks custom agents only when no core agent matches the user's message. Among custom agents, the dispatcher uses the Input column to find the best match.
+Custom agents always have lower routing priority than the 7 core agents. The dispatcher checks custom agents only when no core agent matches the user's message. Among custom agents, the dispatcher uses the Input column to find the best match.
 
 ---
 
@@ -68,6 +69,8 @@ Skills handle complex, multi-step workflows extracted from agents. They are chec
 | `/vault-audit` | librarian | "weekly review", "check the vault", "vault audit", "full audit", "vault health" | Full 7-phase vault audit | active |
 | `/review` | librarian | "review the vault", "quick review", "review notes", "review my notes" | Focused review of recent additions and structure | active |
 | `/bootstrap` | architect | "bootstrap", "set up this vault", "initialize", "tailor to my project" | One-time vault tailoring, self-deletes after run | active |
+| `/expand-vault` | researcher | "expand the vault", "research and grow", "fill the knowledge gaps", "run an expansion pass" | Manual growth loop — pick a gap → researcher creates notes → connector wires them → reflect → repeat | active |
+| `/research-continue` | researcher | "continue researching", "resume research", "pick up where we left off", "research continue" | Resume the researcher's queue from where the previous session left off | active |
 
 > Advanced/Integration agents & skills are added here by `/bootstrap` when enabled, and by `/create-agent` thereafter.
 
