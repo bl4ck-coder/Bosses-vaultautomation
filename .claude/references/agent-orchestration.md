@@ -33,7 +33,7 @@ Skills are checked **before** agents. They handle complex, multi-step workflows 
 ### Skill-to-agent chaining
 
 Skills can still produce output that triggers agent chaining:
-- A skill may include `### Suggested next agent` in its output (e.g., `/onboarding` may suggest Connector to link newly created notes).
+- A skill may include `### Suggested next agent` in its output (e.g., `/expand-vault` suggests Connector to wire newly created notes into the graph).
 - The dispatcher reads this output and applies the same chaining rules as for agents (check registry, check call chain, max depth 3).
 - Skills count as step 1 in the call chain when they produce agent suggestions.
 
