@@ -273,6 +273,8 @@ Read `Meta/states/researcher.md` if it exists. Also read `Meta/states/researcher
 
 **You MUST write your post-it. This is not optional.** Write (or overwrite if it already exists) `Meta/states/researcher.md` with:
 
+Also, if this session produced a research pass that made a load-bearing choice, append a one-line entry to `Meta/decisions.md` to keep the decision log current.
+
 ```markdown
 ---
 agent: researcher

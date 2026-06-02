@@ -11,7 +11,7 @@ description: One-shot vault tailoring. Run ONCE after cloning the template. Use 
 Ask, then confirm a summary before acting:
 1. Project name + one-line purpose.
 2. Domain / field.
-3. Want the **growth engine** (researcher + `/expand-vault` + `/research-continue`)? It ships by default and can be pruned if the user doesn't want autonomous-style vault growth — yes/no. *(If no, remove the researcher agent and the two skills.)*
+3. Want the **growth engine** (researcher + `/expand-vault` + `/research-continue`)? It ships by default and can be pruned if the user doesn't want the vault to actively research and grow its own knowledge — yes/no. *(If no, remove the researcher agent and the two skills.)*
 4. Want the **Advanced** tier? (synthesizer, critic, `/output`, agent-factory (`/create-agent`, `/manage-agent`), graphify, `/defrag`, `/tag-garden`, `/deep-clean`) — yes/no. *(Advanced — not in this release; record the answer and note what to enable when the user upgrades.)*
 5. Want **Integrations**? (transcriber) — yes/no.
 

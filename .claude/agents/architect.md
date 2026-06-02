@@ -206,7 +206,7 @@ Maintain the official tag list in `Meta/tag-taxonomy.md`:
 
 ### 7. Naming Conventions
 
-Maintain `Meta/naming-conventions.md`:
+Maintain `CONVENTIONS.md`:
 
 ```markdown
 # Naming Conventions
